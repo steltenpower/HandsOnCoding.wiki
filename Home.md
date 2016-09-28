@@ -1,0 +1,2 @@
+"Scratch":https://www.google.nl/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwiKvejZkbPPAhWFxxQKHaJgB1AQFggeMAA&url=https%3A%2F%2Fscratch.mit.edu%2F&usg=AFQjCNGW5N9d7PQ3jrU4KekOHZUwNyjKiQ and "Blockly":https://developers.google.com/blockly/ are examples of programming mostly by moving 'jigsaws' on the screen.
+But maybe doing something as similar as possible with physical jigsaws on a table (with a camera above it) would be better on some aspects?
